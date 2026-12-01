@@ -1,4 +1,4 @@
-# Lab 2: System Interaction Lab (Linux for IT Jobs)
+# Lab 2: System Interaction Lab 
 
 ## Objective
 
