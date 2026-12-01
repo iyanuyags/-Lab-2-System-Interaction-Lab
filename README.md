@@ -124,4 +124,4 @@ The `who` and `w` output is in the screenshot under section 7.
 
 **Result:** The RHEL 10 server was investigated from the terminal: its uptime, load, CPU count, terminal, `/etc` layout, logged-in users, live activity and key configuration files were all checked and documented.
 
-#LinuxForITJobs
+
